@@ -1,0 +1,31 @@
+spec_version: 1
+name: broadbandcare
+type: space
+runtime: fastapi
+app: server.app:app
+port: 8000
+description: >
+  Fiber ISP customer support simulation. An AI agent learns to handle real-world
+  broadband support calls: from simple account updates to diagnosing angry
+  customers with connectivity failures. 3 tasks of increasing difficulty with
+  deterministic reward shaping and reactive customer simulation.
+tasks:
+  - name: change_mobile_number
+    difficulty: easy
+    description: >
+      Customer wants to update their registered mobile number.
+      Agent must greet, collect account ID, verify identity,
+      ask for new number, confirm, update system, and close ticket.
+  - name: recharge_not_working
+    difficulty: medium
+    description: >
+      Customer recharged their plan but internet is still not working.
+      Agent must show empathy, collect payment details, verify the
+      transaction, activate service, confirm resolution, and close ticket.
+  - name: no_internet_angry
+    difficulty: hard
+    description: >
+      Customer is angry — modem shows red light, no internet.
+      Agent must de-escalate first, diagnose via ISP backend, choose
+      the correct resolution branch (remote fix or technician), confirm,
+      and close ticket.
