@@ -1,16 +1,3 @@
----
-title: BroadbandCare Environment Server
-emoji: 🧑‍💻
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-pinned: false
-app_port: 8000
-base_path: /web
-tags:
-  - openenv
----
-
 # 🧑‍💻 BroadbandCare — Fiber ISP Customer Support Simulation
 
 > **OpenEnv Hackathon Submission** — A realistic training environment where AI agents learn to handle fiber internet customer support calls step-by-step.
