@@ -77,6 +77,7 @@ Training entrypoint: `train/train_ppo.py`.
 - Artifacts:
   - checkpoints: `artifacts/checkpoints/`
   - run metrics: `train/runs/<timestamp>/metrics.json`
+- training interaction trace: `train/runs/<timestamp>/interactions.jsonl`
   - trained model weights: `artifacts/ppo_model/`
 
 Config file: `train/config.py`.
@@ -136,6 +137,11 @@ Notebook shows:
   - BEFORE: base model
   - AFTER: PPO-trained model
   - step-by-step tool choices and terminal resolution
+- training-time interactions (from `interactions.jsonl`):
+  - prompt
+  - model raw output
+  - parsed tool
+  - reward per step
 
 You can also run trajectory comparison directly in Python via `demo/compare_trajectories.py`.
 
