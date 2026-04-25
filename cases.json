@@ -1,0 +1,242 @@
+[
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Internet is very slow, videos keep buffering.",
+    "location": "Chennai",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 45},
+    "metrics": {
+      "speed_test": {"download": 2.5, "upload": 1.2, "latency": 180},
+      "ping": {"avg": 120, "loss": 5},
+      "router": {"devices": 8, "signal": "medium"}
+    },
+    "solution_path": ["run_speed_test", "get_ping_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "My 200 Mbps plan feels like 10 Mbps since morning.",
+    "location": "Bengaluru",
+    "account": {"plan_speed": 200, "throttled": false, "usage": 62},
+    "metrics": {
+      "speed_test": {"download": 11.4, "upload": 8.7, "latency": 95},
+      "ping": {"avg": 77, "loss": 2},
+      "router": {"devices": 12, "signal": "weak"}
+    },
+    "solution_path": ["run_speed_test", "get_router_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "high_latency",
+    "customer_message": "Gaming ping is terrible tonight.",
+    "location": "Hyderabad",
+    "account": {"plan_speed": 300, "throttled": false, "usage": 51},
+    "metrics": {
+      "speed_test": {"download": 180.0, "upload": 120.0, "latency": 210},
+      "ping": {"avg": 166, "loss": 8},
+      "router": {"devices": 5, "signal": "strong"}
+    },
+    "solution_path": ["get_ping_stats", "search_troubleshooting_docs", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "No internet at all, LOS light is red.",
+    "location": "Mumbai",
+    "account": {"plan_speed": 150, "throttled": false, "usage": 34},
+    "metrics": {
+      "speed_test": {"download": 0.0, "upload": 0.0, "latency": 0},
+      "ping": {"avg": 0, "loss": 100},
+      "router": {"devices": 6, "signal": "none"}
+    },
+    "solution_path": ["get_router_stats", "search_troubleshooting_docs", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "intermittent_connection",
+    "customer_message": "Internet comes and goes every 10 minutes.",
+    "location": "Delhi",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 73},
+    "metrics": {
+      "speed_test": {"download": 52.3, "upload": 35.2, "latency": 88},
+      "ping": {"avg": 91, "loss": 12},
+      "router": {"devices": 10, "signal": "medium"}
+    },
+    "solution_path": ["get_ping_stats", "get_router_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Only 5 Mbps on a 75 Mbps plan.",
+    "location": "Pune",
+    "account": {"plan_speed": 75, "throttled": true, "usage": 99},
+    "metrics": {
+      "speed_test": {"download": 5.2, "upload": 2.8, "latency": 74},
+      "ping": {"avg": 68, "loss": 1},
+      "router": {"devices": 4, "signal": "strong"}
+    },
+    "solution_path": ["get_account_details", "search_troubleshooting_docs", "resolve_ticket"]
+  },
+  {
+    "issue_type": "wifi_drop",
+    "customer_message": "Wi-Fi disconnects whenever I move to bedroom.",
+    "location": "Kolkata",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 38},
+    "metrics": {
+      "speed_test": {"download": 74.0, "upload": 69.0, "latency": 32},
+      "ping": {"avg": 41, "loss": 0},
+      "router": {"devices": 14, "signal": "weak"}
+    },
+    "solution_path": ["get_router_stats", "search_troubleshooting_docs", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "Router internet light is off and work call is in 30 mins.",
+    "location": "Ahmedabad",
+    "account": {"plan_speed": 200, "throttled": false, "usage": 40},
+    "metrics": {
+      "speed_test": {"download": 0.3, "upload": 0.1, "latency": 500},
+      "ping": {"avg": 302, "loss": 65},
+      "router": {"devices": 7, "signal": "medium"}
+    },
+    "solution_path": ["run_speed_test", "get_ping_stats", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "high_latency",
+    "customer_message": "Video calls are lagging badly since yesterday.",
+    "location": "Jaipur",
+    "account": {"plan_speed": 150, "throttled": false, "usage": 57},
+    "metrics": {
+      "speed_test": {"download": 112.4, "upload": 84.2, "latency": 161},
+      "ping": {"avg": 129, "loss": 4},
+      "router": {"devices": 9, "signal": "medium"}
+    },
+    "solution_path": ["get_ping_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Download speed has dropped after recent router reset.",
+    "location": "Lucknow",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 50},
+    "metrics": {
+      "speed_test": {"download": 21.0, "upload": 19.5, "latency": 69},
+      "ping": {"avg": 59, "loss": 2},
+      "router": {"devices": 11, "signal": "medium"}
+    },
+    "solution_path": ["run_speed_test", "get_router_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "intermittent_connection",
+    "customer_message": "Connection drops only at night.",
+    "location": "Kochi",
+    "account": {"plan_speed": 120, "throttled": false, "usage": 66},
+    "metrics": {
+      "speed_test": {"download": 79.6, "upload": 46.1, "latency": 94},
+      "ping": {"avg": 102, "loss": 14},
+      "router": {"devices": 13, "signal": "medium"}
+    },
+    "solution_path": ["get_ping_stats", "search_troubleshooting_docs", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "wifi_drop",
+    "customer_message": "Smart TV keeps losing internet but phone works.",
+    "location": "Indore",
+    "account": {"plan_speed": 80, "throttled": false, "usage": 31},
+    "metrics": {
+      "speed_test": {"download": 63.2, "upload": 54.8, "latency": 40},
+      "ping": {"avg": 37, "loss": 1},
+      "router": {"devices": 16, "signal": "weak"}
+    },
+    "solution_path": ["get_router_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "No internet after rain, ONT keeps rebooting.",
+    "location": "Guwahati",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 42},
+    "metrics": {
+      "speed_test": {"download": 0.0, "upload": 0.0, "latency": 0},
+      "ping": {"avg": 0, "loss": 100},
+      "router": {"devices": 3, "signal": "none"}
+    },
+    "solution_path": ["get_user_broadband_location", "search_troubleshooting_docs", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Pages load slowly but speedtest sometimes looks fine.",
+    "location": "Nagpur",
+    "account": {"plan_speed": 150, "throttled": false, "usage": 58},
+    "metrics": {
+      "speed_test": {"download": 95.0, "upload": 74.0, "latency": 142},
+      "ping": {"avg": 133, "loss": 7},
+      "router": {"devices": 6, "signal": "strong"}
+    },
+    "solution_path": ["get_ping_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "frequent_disconnect",
+    "customer_message": "Internet disconnects whenever microwave runs.",
+    "location": "Surat",
+    "account": {"plan_speed": 60, "throttled": false, "usage": 23},
+    "metrics": {
+      "speed_test": {"download": 52.0, "upload": 47.3, "latency": 46},
+      "ping": {"avg": 49, "loss": 3},
+      "router": {"devices": 9, "signal": "medium"}
+    },
+    "solution_path": ["get_router_stats", "search_troubleshooting_docs", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "No connectivity, office VPN not connecting.",
+    "location": "Noida",
+    "account": {"plan_speed": 300, "throttled": false, "usage": 49},
+    "metrics": {
+      "speed_test": {"download": 0.7, "upload": 0.2, "latency": 410},
+      "ping": {"avg": 290, "loss": 53},
+      "router": {"devices": 5, "signal": "medium"}
+    },
+    "solution_path": ["run_speed_test", "get_ping_stats", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "high_latency",
+    "customer_message": "Ping spikes every few minutes in online classes.",
+    "location": "Coimbatore",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 55},
+    "metrics": {
+      "speed_test": {"download": 82.5, "upload": 70.4, "latency": 129},
+      "ping": {"avg": 141, "loss": 6},
+      "router": {"devices": 8, "signal": "medium"}
+    },
+    "solution_path": ["get_ping_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Internet is crawling after crossing 90% monthly usage.",
+    "location": "Visakhapatnam",
+    "account": {"plan_speed": 120, "throttled": true, "usage": 96},
+    "metrics": {
+      "speed_test": {"download": 9.8, "upload": 5.2, "latency": 84},
+      "ping": {"avg": 76, "loss": 1},
+      "router": {"devices": 7, "signal": "strong"}
+    },
+    "solution_path": ["get_account_details", "search_troubleshooting_docs", "resolve_ticket"]
+  },
+  {
+    "issue_type": "intermittent_connection",
+    "customer_message": "Sometimes the net works, sometimes totally dead.",
+    "location": "Bhopal",
+    "account": {"plan_speed": 80, "throttled": false, "usage": 44},
+    "metrics": {
+      "speed_test": {"download": 38.6, "upload": 20.9, "latency": 109},
+      "ping": {"avg": 118, "loss": 18},
+      "router": {"devices": 15, "signal": "weak"}
+    },
+    "solution_path": ["get_router_stats", "get_ping_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "Internet stopped suddenly after power outage.",
+    "location": "Mysuru",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 41},
+    "metrics": {
+      "speed_test": {"download": 1.1, "upload": 0.4, "latency": 265},
+      "ping": {"avg": 221, "loss": 31},
+      "router": {"devices": 6, "signal": "none"}
+    },
+    "solution_path": ["get_router_stats", "restart_router", "create_support_ticket", "resolve_ticket"]
+  }
+]

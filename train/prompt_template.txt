@@ -1,0 +1,22 @@
+Customer Issue: {message}
+
+Previous Steps:
+{history}
+
+Last Tool Result:
+{last_result}
+
+Available Tools:
+- get_account_details
+- get_user_broadband_location
+- run_speed_test
+- get_ping_stats
+- get_router_stats
+- search_troubleshooting_docs
+- change_dns_settings
+- restart_router
+- create_support_ticket
+- resolve_ticket
+
+Choose next action in JSON only:
+{{"tool": "...", "args": {{}}}}

@@ -1,0 +1,98 @@
+[
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Internet is slow but only after dinner, mornings are fine.",
+    "location": "Thiruvananthapuram",
+    "account": {"plan_speed": 200, "throttled": false, "usage": 67},
+    "metrics": {
+      "speed_test": {"download": 38.0, "upload": 19.0, "latency": 130},
+      "ping": {"avg": 146, "loss": 6},
+      "router": {"devices": 18, "signal": "weak"}
+    },
+    "solution_path": ["get_router_stats", "get_ping_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "ONT power is on but no internet light after lightning.",
+    "location": "Patna",
+    "account": {"plan_speed": 150, "throttled": false, "usage": 39},
+    "metrics": {
+      "speed_test": {"download": 0.0, "upload": 0.0, "latency": 0},
+      "ping": {"avg": 0, "loss": 100},
+      "router": {"devices": 5, "signal": "none"}
+    },
+    "solution_path": ["get_router_stats", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "high_latency",
+    "customer_message": "Meetings freeze though speed test looks acceptable.",
+    "location": "Vadodara",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 53},
+    "metrics": {
+      "speed_test": {"download": 76.5, "upload": 61.0, "latency": 148},
+      "ping": {"avg": 159, "loss": 9},
+      "router": {"devices": 7, "signal": "strong"}
+    },
+    "solution_path": ["get_ping_stats", "change_dns_settings", "resolve_ticket"]
+  },
+  {
+    "issue_type": "intermittent_connection",
+    "customer_message": "Internet drops during rain and recovers randomly.",
+    "location": "Bhubaneswar",
+    "account": {"plan_speed": 120, "throttled": false, "usage": 46},
+    "metrics": {
+      "speed_test": {"download": 44.0, "upload": 22.3, "latency": 118},
+      "ping": {"avg": 132, "loss": 21},
+      "router": {"devices": 10, "signal": "medium"}
+    },
+    "solution_path": ["get_ping_stats", "create_support_ticket", "resolve_ticket"]
+  },
+  {
+    "issue_type": "wifi_drop",
+    "customer_message": "Phone works, laptop keeps disconnecting every 5 minutes.",
+    "location": "Ranchi",
+    "account": {"plan_speed": 80, "throttled": false, "usage": 33},
+    "metrics": {
+      "speed_test": {"download": 61.1, "upload": 48.2, "latency": 43},
+      "ping": {"avg": 56, "loss": 2},
+      "router": {"devices": 17, "signal": "weak"}
+    },
+    "solution_path": ["get_router_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "slow_speed",
+    "customer_message": "Internet feels slow after 95% data usage this month.",
+    "location": "Jodhpur",
+    "account": {"plan_speed": 150, "throttled": true, "usage": 97},
+    "metrics": {
+      "speed_test": {"download": 11.2, "upload": 6.4, "latency": 91},
+      "ping": {"avg": 79, "loss": 2},
+      "router": {"devices": 6, "signal": "strong"}
+    },
+    "solution_path": ["get_account_details", "search_troubleshooting_docs", "resolve_ticket"]
+  },
+  {
+    "issue_type": "frequent_disconnect",
+    "customer_message": "Net disconnects when I turn on Bluetooth speakers.",
+    "location": "Madurai",
+    "account": {"plan_speed": 100, "throttled": false, "usage": 37},
+    "metrics": {
+      "speed_test": {"download": 68.8, "upload": 52.1, "latency": 52},
+      "ping": {"avg": 61, "loss": 4},
+      "router": {"devices": 14, "signal": "medium"}
+    },
+    "solution_path": ["get_router_stats", "restart_router", "resolve_ticket"]
+  },
+  {
+    "issue_type": "no_internet",
+    "customer_message": "Internet down for 4 hours, urgent office deadlines.",
+    "location": "Kanpur",
+    "account": {"plan_speed": 300, "throttled": false, "usage": 52},
+    "metrics": {
+      "speed_test": {"download": 0.5, "upload": 0.1, "latency": 480},
+      "ping": {"avg": 311, "loss": 72},
+      "router": {"devices": 9, "signal": "medium"}
+    },
+    "solution_path": ["run_speed_test", "get_ping_stats", "create_support_ticket", "resolve_ticket"]
+  }
+]
